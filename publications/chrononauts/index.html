@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Chrononauts | Hexuan (Matt) Wang</title>
-<meta name="description" content="Chrononauts: reasoning and search agents whose knowledge is fixed at seven past dates from 2013 to 2024, with matching corpora, so forecasting and discovery can be tested against real history." />
+<meta name="description" content="Chrononauts: a resource of language models whose knowledge is fixed at seven past dates from 2013 to 2024, with matching corpora, so forecasting and discovery can be tested against real history." />
 <link rel="canonical" href="https://mattwang123.github.io/publications/chrononauts/" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a4a7a'/%3E%3Ctext x='50' y='67' font-family='Helvetica,Arial,sans-serif' font-size='42' font-weight='600' fill='%23ffffff' text-anchor='middle'%3EHW%3C/text%3E%3C/svg%3E" />
 <script>(function(){try{var t=localStorage.getItem('theme')||'light';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
@@ -27,12 +27,13 @@
   <p>Language models are increasingly asked to reason about what they do not yet know: to forecast events, or to work toward discoveries. Testing this requires questions whose answers the model has never seen, and the past provides them, because we know how events turned out. But a modern model has usually read the outcome. If it names the winner of an election, it may be remembering rather than predicting. Asking it to respect a past date, or limiting what it can search, does not change what it remembers. A valid test needs a model that has never seen later text, yet can still reason and search, with a corpus from its own time to search.</p>
 
   <h2>What we build</h2>
-  <p>Chrononauts is a suite of language models whose knowledge is fixed in the past. At seven cutoffs from 2013 to 2024, it provides a 3B reasoning and search agent whose training data stops at the cutoff at every stage, a matching corpus of Wikipedia and news (Wikipedia rebuilt from its full edit history), and the data, filters and recipe behind them. Paired training examples, the same question searched in a corpus that reports the event and in one that ends before it, teach each agent to say when its sources stop short, so that a guess is labelled as a forecast rather than presented as a fact. Models and corpora are released separately, so any agent can search any corpus.</p>
+  <p>Chrononauts is a resource of language models whose knowledge is fixed in the past. At seven cutoffs from 2013 to 2024, it provides a 3B reasoning and search agent whose training data stops at the cutoff at every stage, a matching corpus of Wikipedia and news (Wikipedia rebuilt from its full edit history), the data, filters and recipe behind them, and evaluation tools. Paired training examples, the same question searched in a corpus that reports the event and in one that ends before it, teach each agent to say when its sources stop short, so that a guess is labelled as a forecast rather than presented as a fact. Models and corpora are released separately, so any agent can search any corpus.</p>
 
   <h2>Results</h2>
   <ul class="res">
     <li><strong>Locked in time.</strong> When the answer is not in their retrieved passages, the agents answer only 0.55% of questions about later events correctly, about a quarter of the rate of open 8B models.</li>
-    <li><strong>Still capable.</strong> In the same search setup, the 2024 agent outperforms Qwen2.5-3B, from a base model pretrained on about 1% as much text.</li>
+    <li><strong>Still capable.</strong> In the same search setup, the 2024 agent outperforms same-size search agents with only 1 to 2.5% of their pretraining text.</li>
+    <li><strong>Aware of its limits.</strong> An agent labels 76% of its answers about later events as forecasts when it searches its own corpus, but only 24% when it searches a corpus that reports those events.</li>
     <li><strong>Knowledge set by the corpus.</strong> A newer corpus lifts an older agent by 10 to 17 points, while a newer model adds about one, so researchers can set what an agent knows by choosing its corpus, without retraining.</li>
   </ul>
 
