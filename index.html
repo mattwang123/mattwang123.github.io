@@ -101,7 +101,7 @@ main{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
 .links svg{width:16px;height:16px;display:block;flex:none}
 .label{font-size:.76em;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--soft);margin:26px 0 6px}
 h1{font-size:clamp(38px,3.4vw,48px);font-weight:600;line-height:1.1;letter-spacing:-.018em;margin-bottom:22px}h1 .nick{color:var(--soft);font-weight:400}
-.hero-text{position:relative;min-width:0}.hero-text > p{text-align:left;hyphens:manual;-webkit-hyphens:manual;text-wrap:pretty}
+.hero-text{position:relative;z-index:5;min-width:0}.hero-text > p{text-align:left;hyphens:manual;-webkit-hyphens:manual;text-wrap:pretty}
 .nb{white-space:nowrap}
 .news li > span:last-child{text-wrap:balance}
 .bcard p,.bitem-t,.bitem-d,.pub-title,.pub-tldr{text-wrap:pretty;hyphens:manual}.hero-text p + p{margin-top:16px}
@@ -132,7 +132,7 @@ h2{font-size:28px;font-weight:600;letter-spacing:-.01em;margin-bottom:20px}
 .pub-venue{font-size:15.5px;margin-top:6px}.pub-kw{color:var(--soft);font-size:14.5px;display:block;margin-top:4px}
 .pub-tldr{font-size:16px;margin-top:8px;max-width:50em;text-wrap:pretty}
 .rows{list-style:none}.rows li{display:grid;grid-template-columns:1fr auto;gap:4px 24px;padding:10px 0;border-bottom:1px solid var(--line);align-items:baseline}.rows li:last-child{border-bottom:0}
-.sub{display:block;font-size:14.5px;color:var(--soft)}.terms{font-size:14.5px;color:var(--soft);text-align:right}
+.sub{display:block;font-size:14.5px;color:var(--soft)}.sub a{white-space:nowrap}.terms{font-size:14.5px;color:var(--soft);text-align:right}
 .amt{color:var(--tint-ink);font-size:14.5px;font-weight:600;margin-left:4px}
 .bgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .bcard{padding:22px 24px;border:1px solid var(--line);border-radius:14px}
@@ -146,7 +146,7 @@ footer{margin-top:32px;padding:24px 0 40px;border-top:1px solid var(--line);font
 .to-top.show{opacity:1;visibility:visible}.to-top:hover{color:var(--accent)}.to-top svg{width:17px;height:17px;display:block}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media (max-width:860px){.hero{grid-template-columns:1fr;gap:24px;padding:24px 0;align-content:start}.portrait{width:170px}.status{grid-template-columns:1fr;margin-top:0}h1{font-size:36px}.js .peek-card{left:0!important;width:100%}}
-@media (max-width:700px){.brand{display:none}.topnav{margin-left:0;gap:18px;overflow-x:auto;scrollbar-width:none}.topnav::-webkit-scrollbar{display:none}.bar{--navh:56px;height:56px}.theme-btn{margin-left:auto}}
+@media (max-width:700px){.brand{display:none}.topnav{margin-left:0;gap:18px;overflow-x:auto;scrollbar-width:none}.topnav::-webkit-scrollbar{display:none}.topnav.more{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}.bar{--navh:56px;height:56px}.theme-btn{margin-left:auto}}
 @media (max-width:760px){.bgrid{grid-template-columns:1fr}.hero-text > p{text-align:left}}
 @media (max-width:560px){body{font-size:16px}.news li{grid-template-columns:1fr;gap:0}.rows li{grid-template-columns:1fr}.terms{text-align:left}.pub-kw{display:block;margin:4px 0 0}}
 @media print{.topbar,.to-top,.skip,.more-btn{display:none!important}.js .news.collapsed li.more{display:grid}.js .peek-card{display:block;position:static;box-shadow:none;width:100%;margin-top:8px}}
@@ -224,11 +224,11 @@ footer{margin-top:32px;padding:24px 0 40px;border-top:1px solid var(--line);font
   <li><span>Reviewer<span class="sub">Conference on Neural Information Processing Systems (NeurIPS)</span></span><span class="terms">2026</span></li>
 </ul></section>
 <section class="page" id="teaching"><h2>Teaching Assistant</h2><ul class="rows">
-  <li><span>NLP: Self-Supervised Models<span class="sub">601.471/671 · with <a href="https://danielkhashabi.com/" target="_blank" rel="noopener noreferrer">Daniel Khashabi</a></span></span><span class="terms">Fall 2026</span></li>
-  <li><span>Artificial Intelligence<span class="sub">601.664 · with <a href="https://www.cs.jhu.edu/~phi/" target="_blank" rel="noopener noreferrer">Philipp Koehn</a> and <a href="https://www.tshu.io/" target="_blank" rel="noopener noreferrer">Tianmin Shu</a></span></span><span class="terms">Spring 2025 · Fall 2025 · Spring 2026</span></li>
-  <li><span>Numerical Linear Algebra<span class="sub">553.480/680 · with <a href="https://www.ams.jhu.edu/~eyink/" target="_blank" rel="noopener noreferrer">Gregory Eyink</a></span></span><span class="terms">Fall 2025</span></li>
-  <li><span>Linear Algebra &amp; Data Science<span class="sub">553.291/295 · with <a href="https://engineering.jhu.edu/faculty/mario-micheli/" target="_blank" rel="noopener noreferrer">Mario Micheli</a></span></span><span class="terms">Spring 2024 · Spring 2025 · Fall 2025</span></li>
-  <li><span>Mathematical Foundations for Computer Science<span class="sub">601.230</span></span><span class="terms">Fall 2024</span></li>
+  <li><span>NLP: Self-Supervised Models<span class="sub">601.471/671 · with Prof.&nbsp;<a href="https://danielkhashabi.com/" target="_blank" rel="noopener noreferrer">Daniel Khashabi</a></span></span><span class="terms">Fall 2026</span></li>
+  <li><span>Artificial Intelligence<span class="sub">601.664 · with Prof.&nbsp;<a href="https://www.cs.jhu.edu/~phi/" target="_blank" rel="noopener noreferrer">Philipp Koehn</a> and Prof.&nbsp;<a href="https://www.tshu.io/" target="_blank" rel="noopener noreferrer">Tianmin Shu</a></span></span><span class="terms">Spring 2025 · Fall 2025 · Spring 2026</span></li>
+  <li><span>Numerical Linear Algebra<span class="sub">553.480/680 · with Prof.&nbsp;<a href="https://www.ams.jhu.edu/~eyink/" target="_blank" rel="noopener noreferrer">Gregory Eyink</a></span></span><span class="terms">Fall 2025</span></li>
+  <li><span>Linear Algebra &amp; Data Science<span class="sub">553.291/295 · with Dr.&nbsp;<a href="https://engineering.jhu.edu/faculty/mario-micheli/" target="_blank" rel="noopener noreferrer">Mario Micheli</a></span></span><span class="terms">Spring 2024 · Spring 2025 · Fall 2025</span></li>
+  <li><span>Mathematical Foundations for Computer Science<span class="sub">601.230 · with Prof.&nbsp;<a href="https://www.cs.jhu.edu/faculty/gagan-garg/" target="_blank" rel="noopener noreferrer">Gagan Garg</a></span></span><span class="terms">Fall 2024</span></li>
 </ul></section>
 <section class="page" id="beyond"><h2>Beyond</h2><div class="bgrid">
   <article class="bcard"><div class="bhead"><span class="stat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg></span><h3>I love singing</h3></div>
@@ -238,7 +238,7 @@ footer{margin-top:32px;padding:24px 0 40px;border-top:1px solid var(--line);font
     <div class="bitem"><div class="bitem-t"><a href="https://engineering.jhu.edu/ams/news/seeing-sound/" target="_blank" rel="noopener noreferrer">Reconstructing the mathematics of FM sound synthesis</a></div><div class="bitem-d">with <a href="https://engineering.jhu.edu/faculty/daniel-naiman/" target="_blank" rel="noopener noreferrer">Prof. Daniel Naiman</a></div></div>
     <div class="bitem"><div class="bitem-t"><a href="https://sports-analytics.cs.jhu.edu/baseball-scheduling-optimization/" target="_blank" rel="noopener noreferrer">Sport scheduling optimization</a></div><div class="bitem-d">with the JHU Sports Analytics group; schedules adopted by <span class="hl">Minor League Baseball</span></div></div></article>
 </div></section>
-<footer>Hexuan (Matt) Wang · Baltimore, MD · Updated November 2026</footer>
+<footer>Hexuan (Matt) Wang · Baltimore, MD · Updated December 2026</footer>
 </main>
 <button class="to-top" id="toTop" type="button" aria-label="Back to top">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
@@ -269,8 +269,8 @@ footer{margin-top:32px;padding:24px 0 40px;border-top:1px solid var(--line);font
   more.addEventListener('click',function(){var c=list.classList.toggle('collapsed');more.textContent=c?'Show more':'Show less';more.setAttribute('aria-expanded',String(!c));});
   /* nav highlight and back to top */
   var pages=[].slice.call(document.querySelectorAll('.page')),navs=[].slice.call(document.querySelectorAll('.topnav a')),byId={},toTop=document.getElementById('toTop');
-  navs.forEach(function(a){byId[a.getAttribute('href').slice(1)]=a;});
-  function spy(){var cur=pages[0];pages.forEach(function(p){if(p.getBoundingClientRect().top<=140)cur=p;});if(innerHeight+scrollY>=document.documentElement.scrollHeight-6)cur=pages[pages.length-1];navs.forEach(function(a){a.classList.remove('current');a.removeAttribute('aria-current');});byId[cur.id].classList.add('current');byId[cur.id].setAttribute('aria-current','true');toTop.classList.toggle('show',scrollY>innerHeight*.8);}
+  navs.forEach(function(a){byId[a.getAttribute('href').slice(1)]=a;});var nav=document.querySelector('.topnav'),lastCur=null;function fade(){nav.classList.toggle('more',nav.scrollLeft+nav.clientWidth<nav.scrollWidth-2);}nav.addEventListener('scroll',fade,{passive:true});addEventListener('resize',fade);fade();
+  function spy(){var cur=pages[0];pages.forEach(function(p){if(p.getBoundingClientRect().top<=140)cur=p;});if(innerHeight+scrollY>=document.documentElement.scrollHeight-6)cur=pages[pages.length-1];navs.forEach(function(a){a.classList.remove('current');a.removeAttribute('aria-current');});byId[cur.id].classList.add('current');byId[cur.id].setAttribute('aria-current','true');if(cur!==lastCur){lastCur=cur;var a=byId[cur.id],nr=nav.getBoundingClientRect(),ar=a.getBoundingClientRect();if(nav.scrollWidth>nav.clientWidth&&(ar.left<nr.left||ar.right>nr.right))nav.scrollTo({left:nav.scrollLeft+ar.left-nr.left-(nr.width-ar.width)/2,behavior:'smooth'});}toTop.classList.toggle('show',scrollY>innerHeight*.8);}
   toTop.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
   var tick=false;addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(function(){spy();tick=false;});}},{passive:true});addEventListener('resize',spy);spy();
 })();
