@@ -42,7 +42,7 @@
   <ul class="res">
     <li>State-of-the-art models fail on at least 23% of the questions (GPT-5 reaches 76.8%), and Llama-3.3-70B fails on 65.5%. Accuracy falls as each complexity measure rises.</li>
     <li>In zero-shot use, most failures start with comprehension: the model misreads the scientific question and sets out to compute the wrong thing.</li>
-    <li>Giving models the correct plan helps only a little and does not close the gap. Both natural-language and code-based methods struggle to carry out long chains of computation over structured data, so execution, not only strategy, is the bottleneck. Generalist models can even get worse when made to follow an external plan.</li>
+    <li>Giving models the correct plan, which spells out what to compute, helps only a little and does not close the gap. Both natural-language and code-based methods struggle to carry out long chains of computation over structured data, so execution remains a bottleneck even when comprehension is resolved. Generalist models can even get worse when made to follow an external plan.</li>
   </ul>
   <p style="margin-top:14px">For scientific agents, this means reliable execution over structured data is as important as planning.</p>
 
