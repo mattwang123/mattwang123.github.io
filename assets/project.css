@@ -22,7 +22,7 @@ h1{font-size:clamp(28px,3.2vw,38px);line-height:1.22;font-weight:700;letter-spac
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .links a,.links span{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border:1px solid var(--line);border-radius:8px;font-size:.82em;font-weight:500;color:var(--soft);text-decoration:none}
 .links a:hover{color:var(--accent);border-color:var(--accent);background:var(--tint)}
-.links span{border-style:dashed;opacity:.75}
+.links span{border-style:dashed;opacity:.75}.links a.primary{color:var(--tint-ink);background:var(--tint);border-color:transparent}.links a.primary:hover{border-color:var(--accent)}.explore{margin-top:14px;padding:11px 15px;border-left:3px solid var(--accent);background:var(--tint);border-radius:0 8px 8px 0;font-size:15.5px;line-height:1.55}.explore a{color:var(--tint-ink);font-weight:600}
 .links svg{width:14px;height:14px;display:block;flex:none}
 figure{margin:36px 0 8px}
 figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);background:#fff}
